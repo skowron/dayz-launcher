@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "DayZ launcher"
+git branch -M main
+git remote add origin https://github.com/TWOJ_LOGIN/dayz-launcher.git
+git push -u origin main
